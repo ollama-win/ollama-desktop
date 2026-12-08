@@ -3,7 +3,7 @@
 Local open-weights model runtime and **Modelfile** configuration helper for **Ollama**—managing GPU layer offload across **CUDA**, **ROCm (rocBLAS)**, and **Metal**, NUMA memory pinning, and `keep_alive` context budgets.
 
 <p align="center">
-<img width="844" height="844" alt="images1" src="https://github.com/user-attachments/assets/1850ae1f-b25c-46c8-9b64-b42ae409ae73" />
+<img width="244" height="244" alt="images1" src="https://github.com/user-attachments/assets/1850ae1f-b25c-46c8-9b64-b42ae409ae73" />
 <img width="897" height="585" alt="images2" src="https://github.com/user-attachments/assets/08425a02-abc3-4dbd-baa6-b906aff34c8c" />
 
 
